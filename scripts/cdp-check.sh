@@ -2,7 +2,7 @@
 # Probe Chromium CDP endpoints for unauthenticated control surface.
 set -u
 
-for port in 9222 9223 9229; do
+for port in 9222 9223 9225 9229; do
   url="http://127.0.0.1:$port/json/version"
   if ! curl -s -m 2 "$url" >/dev/null 2>&1; then
     echo "port $port: closed"

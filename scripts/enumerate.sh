@@ -21,7 +21,7 @@ say "tailnet"
 command -v tailscale >/dev/null && tailscale status 2>/dev/null | head -20 || echo "tailscale not found"
 
 say "cdp debug ports"
-for p in 9222 9223 9229; do
+for p in 9222 9223 9225 9229; do
   if curl -s -m 2 "http://127.0.0.1:$p/json/version" >/dev/null 2>&1; then
     echo "port $p: CDP OPEN"
     curl -s -m 2 "http://127.0.0.1:$p/json/version" | head -5
@@ -47,7 +47,7 @@ done
 
 say "world-writable dirs in PATH"
 echo "$PATH" | tr ':' '\n' | while read -r d; do
-  [ -d "$d" ] && [ -w "$d" ] && [ ! -O "$d" ] && echo "writable-not-owned: $d"
+  [ -d "$d" ] && [ -perm -0002 "$d" ] && echo "world-writable PATH dir: $d"
 done
 
 say "kernel + uptime"

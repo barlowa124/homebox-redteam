@@ -176,13 +176,15 @@ audit stream plus `agent_exec` keying attributes callers.
 `detections/auditd.rules` implements:
 
 - execve logging for all processes (`agent_exec` key).
-- write watches on agent configs, `.ssh`, `.aws`, sudoers, and PATH
-  directories.
+- write watches on agent configs, `.ssh`, `.aws`, `~/.config/gh`,
+  `~/.gnupg`, `~/.git-credentials`, sudoers, and PATH directories.
 - user bin directory watch for new helper scripts.
 
 Gaps to close:
 
 - No file-read auditing on credential stores (writes only today).
+- Directory watches do not cover in-place writes to existing files.
+  Those need per-file watches or an integrity tool such as AIDE.
 - No network-listener diff. Run `scripts/enumerate.sh` on a cron and
   diff the port summary.
 - CDP exposure has no preventive control. Consider
