@@ -1,0 +1,187 @@
+
+=== listeners (tcp/udp) ===
+Netid State  Recv-Q Send-Q                          Local Address:Port  Peer Address:PortProcess
+udp   UNCONN 0      0                                     0.0.0.0:1228       0.0.0.0:*    users:(("Hearthstone.bin",pid=1898594,fd=91))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=3537980,fd=147))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=3537980,fd=79))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=3537980,fd=64))
+udp   UNCONN 0      0                                     0.0.0.0:5353       0.0.0.0:*    users:(("adb",pid=2720788,fd=19))
+udp   UNCONN 0      0                                     0.0.0.0:5353       0.0.0.0:*    users:(("adb",pid=2720788,fd=16))
+udp   UNCONN 0      0                                     0.0.0.0:5353       0.0.0.0:*    users:(("adb",pid=2720788,fd=13))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=776969,fd=74))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=776969,fd=73))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=776969,fd=71))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=3538231,fd=99))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=3538231,fd=97))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=3538231,fd=33))
+udp   UNCONN 0      0                                 224.0.0.251:5353       0.0.0.0:*    users:(("chromium",pid=3538231,fd=30))
+udp   UNCONN 0      0                                     0.0.0.0:5353       0.0.0.0:*   
+udp   UNCONN 0      0                                     0.0.0.0:20048      0.0.0.0:*   
+udp   UNCONN 0      0                                     0.0.0.0:33860      0.0.0.0:*    users:(("chromium",pid=3538231,fd=219))
+udp   UNCONN 0      0                                     0.0.0.0:36448      0.0.0.0:*    users:(("qemu-system-x86",pid=2097594,fd=150))
+udp   UNCONN 0      0                                     0.0.0.0:37673      0.0.0.0:*    users:(("chromium",pid=776969,fd=59))
+udp   UNCONN 0      0                                     0.0.0.0:37858      0.0.0.0:*    users:(("qemu-system-x86",pid=2097594,fd=157))
+udp   UNCONN 0      0                                     0.0.0.0:38045      0.0.0.0:*    users:(("chromium",pid=3538231,fd=158))
+udp   UNCONN 0      0                                     0.0.0.0:38085      0.0.0.0:*    users:(("chromium",pid=3538231,fd=226))
+udp   UNCONN 0      0                                     0.0.0.0:38598      0.0.0.0:*    users:(("chromium",pid=3538231,fd=112))
+udp   UNCONN 0      0                                     0.0.0.0:38931      0.0.0.0:*    users:(("chromium",pid=3538231,fd=80))
+udp   UNCONN 0      0                                     0.0.0.0:39154      0.0.0.0:*    users:(("qemu-system-x86",pid=2097594,fd=152))
+udp   UNCONN 0      0                                     0.0.0.0:39222      0.0.0.0:*    users:(("chromium",pid=3538231,fd=191))
+udp   UNCONN 0      0                                     0.0.0.0:39573      0.0.0.0:*    users:(("chromium",pid=3538231,fd=187))
+udp   UNCONN 0      0                                     0.0.0.0:39913      0.0.0.0:*    users:(("chromium",pid=776969,fd=176))
+udp   UNCONN 0      0                                     0.0.0.0:39929      0.0.0.0:*    users:(("qemu-system-x86",pid=2097594,fd=63))
+udp   UNCONN 0      0                                     0.0.0.0:40056      0.0.0.0:*    users:(("qemu-system-x86",pid=2097594,fd=155))
+udp   UNCONN 0      0                                     0.0.0.0:40385      0.0.0.0:*    users:(("chromium",pid=3538231,fd=235))
+udp   UNCONN 0      0                                     0.0.0.0:40510      0.0.0.0:*    users:(("chromium",pid=3538231,fd=149))
+udp   UNCONN 0      0                                     0.0.0.0:40573      0.0.0.0:*    users:(("Hearthstone.bin",pid=1898594,fd=92))
+udp   UNCONN 0      0                                   127.0.0.1:41111      0.0.0.0:*    users:(("adb",pid=2720788,fd=7))
+udp   UNCONN 0      0                                     0.0.0.0:41641      0.0.0.0:*   
+udp   UNCONN 0      0                                     0.0.0.0:45287      0.0.0.0:*    users:(("qemu-system-x86",pid=2097594,fd=163))
+udp   UNCONN 0      0                                     0.0.0.0:45318      0.0.0.0:*   
+udp   UNCONN 0      0                                     0.0.0.0:48266      0.0.0.0:*    users:(("chromium",pid=776969,fd=129))
+udp   UNCONN 0      0                                     0.0.0.0:50059      0.0.0.0:*    users:(("chromium",pid=3538231,fd=199))
+udp   UNCONN 0      0                                     0.0.0.0:50222      0.0.0.0:*    users:(("chromium",pid=776969,fd=124))
+udp   UNCONN 0      0                                     0.0.0.0:51496      0.0.0.0:*    users:(("qemu-system-x86",pid=2097594,fd=160))
+udp   UNCONN 0      0                                     0.0.0.0:54868      0.0.0.0:*    users:(("chromium",pid=3538231,fd=155))
+udp   UNCONN 0      0                                     0.0.0.0:55462      0.0.0.0:*    users:(("chromium",pid=3538231,fd=184))
+udp   UNCONN 0      0                                     0.0.0.0:56616      0.0.0.0:*    users:(("chromium",pid=3538231,fd=165))
+udp   UNCONN 0      0                                     0.0.0.0:56757      0.0.0.0:*    users:(("qemu-system-x86",pid=2097594,fd=56))
+udp   UNCONN 0      0                                     0.0.0.0:57577      0.0.0.0:*    users:(("chromium",pid=3538231,fd=153))
+udp   UNCONN 0      0                                     0.0.0.0:58722      0.0.0.0:*    users:(("chromium",pid=776969,fd=67))
+udp   UNCONN 0      0                                     0.0.0.0:58845      0.0.0.0:*   
+udp   UNCONN 0      0                                     0.0.0.0:59821      0.0.0.0:*    users:(("qemu-system-x86",pid=2097594,fd=156))
+udp   UNCONN 0      0                                     0.0.0.0:59923      0.0.0.0:*   
+udp   UNCONN 0      0                                  172.17.0.1:53         0.0.0.0:*   
+udp   UNCONN 0      0                                  127.0.0.54:53         0.0.0.0:*   
+udp   UNCONN 0      0                               127.0.0.53%lo:53         0.0.0.0:*   
+udp   UNCONN 0      0                                     0.0.0.0:111        0.0.0.0:*   
+udp   UNCONN 0      0                                   127.0.0.1:735        0.0.0.0:*   
+udp   UNCONN 0      0                                        [::]:5353          [::]:*   
+udp   UNCONN 0      0                                           *:5353             *:*    users:(("adb",pid=2720788,fd=20))
+udp   UNCONN 0      0                                        [::]:20048         [::]:*   
+udp   UNCONN 0      0                                           *:33233            *:*    users:(("chromium",pid=776969,fd=141))
+udp   UNCONN 0      0                                           *:33925            *:*    users:(("chromium",pid=3538231,fd=229))
+udp   UNCONN 0      0                                           *:35105            *:*    users:(("cloudflared",pid=1155053,fd=10))
+udp   UNCONN 0      0                                           *:36207            *:*    users:(("chromium",pid=3538231,fd=245))
+udp   UNCONN 0      0                                           *:38873            *:*    users:(("chromium",pid=3538231,fd=188))
+udp   UNCONN 0      0                                           *:38887            *:*    users:(("chromium",pid=3538231,fd=185))
+udp   UNCONN 0      0                                           *:40047            *:*    users:(("chromium",pid=3538231,fd=167))
+udp   UNCONN 0      0                                        [::]:41641         [::]:*   
+udp   UNCONN 0      0                                           *:42150            *:*    users:(("chromium",pid=3538231,fd=200))
+udp   UNCONN 0      0                                           *:42562            *:*    users:(("chromium",pid=3538231,fd=189))
+udp   UNCONN 0      0                                        [::]:43349         [::]:*   
+udp   UNCONN 0      0                                           *:43381            *:*    users:(("chromium",pid=776969,fd=178))
+udp   UNCONN 0      0                                           *:46856            *:*    users:(("chromium",pid=776969,fd=148))
+udp   UNCONN 0      0                                           *:46902            *:*    users:(("chromium",pid=3538231,fd=118))
+udp   UNCONN 0      0                                        [::]:47043         [::]:*   
+udp   UNCONN 0      0                                           *:47716            *:*    users:(("chromium",pid=776969,fd=155))
+udp   UNCONN 0      0                                           *:48730            *:*    users:(("chromium",pid=3538231,fd=216))
+udp   UNCONN 0      0                                           *:50457            *:*    users:(("chromium",pid=3538231,fd=223))
+udp   UNCONN 0      0                                           *:53949            *:*    users:(("chromium",pid=776969,fd=91))
+udp   UNCONN 0      0                                           *:54521            *:*    users:(("chromium",pid=3538231,fd=181))
+udp   UNCONN 0      0                                           *:57150            *:*    users:(("chromium",pid=3538231,fd=168))
+
+=== listening summary by port ===
+      3 53
+      2 9224
+      2 631
+      2 22
+      2 2049
+      2 20048
+      2 111
+      1 9225
+      1 9223
+      1 9222
+      1 8790
+      1 8789
+      1 8766
+      1 8641
+      1 8471
+      1 8123
+      1 8020
+      1 8015
+      1 8002
+      1 8001
+      1 8000
+      1 7861
+      1 6767
+      1 5903
+      1 5902
+      1 5900
+      1 55425
+      1 54957
+      1 5037
+      1 5002
+
+=== remote-access services ===
+  paseo.service                                loaded active running Paseo daemon — phone/remote agent control on :6767
+  wayvnc-dp1.service                           loaded active running wayvnc loopback backend for xrdp - DP-1 (::1 only)
+  wayvnc-dp2.service                           loaded active running wayvnc loopback backend for xrdp - DP-2 (::1 only)
+  wayvnc.service                               loaded active running wayvnc VNC server (Tailscale only)
+  sshd.service                         loaded active running OpenSSH Daemon
+  tailscaled.service                   loaded active running Tailscale node agent
+  xrdp-dp2.service                     loaded active running xrdp daemon (DP-2 backend)
+  xrdp-sesman.service                  loaded active running xrdp session manager
+  xrdp.service                         loaded active running xrdp daemon
+
+=== tailnet ===
+100.68.164.41   omarchy            barlowa124@  linux    -                           
+100.78.228.112  asdfs-macbook-air  barlowa124@  macOS    -                           
+100.92.19.88    pixel-7-pro        barlowa124@  android  offline, last seen 29d ago  
+
+=== cdp debug ports ===
+port 9222: CDP OPEN
+{
+   "Browser": "Chrome/155.0.8059.84",
+   "Protocol-Version": "1.3",
+   "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+   "V8-Version": "15.5.35.25",
+port 9223: CDP OPEN
+{
+   "Browser": "Chrome/155.0.8059.84",
+   "Protocol-Version": "1.3",
+   "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+   "V8-Version": "15.5.35.25",
+port 9229: closed
+
+=== agent / editor infra ports ===
+port 44900: OPEN
+port 11434: OPEN
+port 11435: OPEN
+
+=== privileged + setuid binaries (top 40 by recency) ===
+/usr/bin/ksu
+/usr/bin/unix_chkpwd
+/usr/bin/chage
+/usr/bin/gpasswd
+/usr/bin/passwd
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/bin/mount
+/usr/bin/newgrp
+/usr/bin/su
+/usr/bin/umount
+/usr/bin/sudo
+/usr/bin/fusermount3
+/usr/bin/mount.cifs
+/usr/bin/fusermount
+/usr/bin/pkexec
+/usr/bin/nvidia-modprobe
+/usr/bin/mount.nfs
+/usr/bin/cdda2wav
+/usr/bin/cdrecord
+/usr/bin/readcd
+/usr/bin/rscsi
+
+=== agent config dirs present ===
+/home/asdf/.config/devin: present (29 files)
+/home/asdf/.config/opencode: present (2722 files)
+/home/asdf/.claude: present (8 files)
+/home/asdf/.config/gh: present (2 files)
+/home/asdf/.ssh: present (8 files)
+
+=== world-writable dirs in PATH ===
+
+=== kernel + uptime ===
+Linux omarchy 7.2.8-9-omarchy #1 SMP PREEMPT_DYNAMIC Sat, 17 Oct 2026 22:09:33 +0000 x86_64 GNU/Linux
+ 23:36:14 up 4 days, 15:04,  1 user,  load average: 37.06, 37.15, 40.31

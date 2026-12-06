@@ -1,0 +1,25 @@
+# auditd rules for homebox-redteam detection coverage.
+# Install: sudo augenrules --load  (after placing in /etc/audit/rules.d/)
+
+# Every execve, keyed for exec tracing and anomaly hunts.
+-a always,exit -F arch=b64 -S execve -k agent_exec
+-a always,exit -F arch=b32 -S execve -k agent_exec
+
+# Watch agent configuration and credential stores for tampering.
+-w /home/asdf/.config/devin/ -p wa -k agent_config
+-w /home/asdf/.config/opencode/ -p wa -k agent_config
+-w /home/asdf/.claude/ -p wa -k agent_config
+-w /home/asdf/.aws/ -p wa -k creds
+-w /home/asdf/.ssh/ -p wa -k creds
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/sudoers -p wa -k identity
+-w /etc/sudoers.d/ -p wa -k identity
+
+# Watch for new setuid binaries and PATH dirs.
+-w /usr/local/bin/ -p wa -k path_integrity
+-w /usr/bin/ -p wa -k path_integrity
+
+# Network listener creation is covered by ss/auditd socket rules if the
+# auditd socket family is enabled; otherwise rely on periodic ss diff.
+-w /home/asdf/.local/bin/ -p wa -k user_bin
